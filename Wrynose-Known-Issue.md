@@ -2,9 +2,8 @@
 | --- | --- |
 | Issue ID | KI-001 |
 | Status | Open — verified workaround available |
-| Affected release | [BSP release or commit] |
+| Affected release | https://github.com/compulab-yokneam/meta-bsp-imx95/tree/wrynose-6.18.20-2.0.0 |
 | Affected recipes | `glibc`, `binutils-cross-aarch64` |
-| Tracking issue | [GitHub issue link] |
 | Fixed in | Not yet confirmed |
 
 <h2><span>Symptoms</span></h2><p><span>Builds using the affected Wrynose configuration can fail for </span><code><span>glibc</span></code><span> and </span><code><span>binutils-cross-aarch64</span></code><span> when shallow Git fetching is enabled.</span></p><p><span>An attempt to disable shallow fetching with an ordinary override may produce this warning:</span></p><pre><code><span>Variable key BB_GIT_SHALLOW:pn-binutils-cross-${TARGET_ARCH} (1)
